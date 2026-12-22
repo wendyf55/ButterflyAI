@@ -1,0 +1,9 @@
+{
+  "n_real_photos": 4077,
+  "accuracy_baseline_pooled": 0.9688496443463331,
+  "accuracy_cpda_pooled": 0.9656610252636743,
+  "right_only_baseline": 81,
+  "right_only_cpda": 68,
+  "p_exact_two_sided": 0.32558038049943583,
+  "rule": "pre-set: p < 0.05; if not significant, keep the CPDA model"
+}

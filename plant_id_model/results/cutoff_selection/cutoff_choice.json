@@ -1,0 +1,28 @@
+{
+  "rule": "lowest cut-off with >= 97% accuracy on kept plain photos (xval out-of-fold)",
+  "xval_run": "multiclass_xval_2026-10-20_1536",
+  "n_photos": 5638,
+  "accuracy_without_cutoff": 0.8428520752039731,
+  "targets": {
+    "0.95": {
+      "cutoff": 0.85785115,
+      "share_kept": 0.7715501951046471,
+      "accuracy_on_kept": 0.9501149425287356
+    },
+    "0.97": {
+      "cutoff": 0.95151955,
+      "share_kept": 0.701135154310039,
+      "accuracy_on_kept": 0.9701492537313433
+    },
+    "0.98": {
+      "cutoff": 0.9827171,
+      "share_kept": 0.642603760198652,
+      "accuracy_on_kept": 0.9801269666022633
+    }
+  },
+  "used_cutoff": {
+    "value": 0.952,
+    "share_kept": 0.7004256828662646,
+    "accuracy_on_kept": 0.9703722461382629
+  }
+}

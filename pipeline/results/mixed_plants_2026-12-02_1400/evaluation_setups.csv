@@ -1,0 +1,5 @@
+set-up,species labels given,right labels,label precision,target recall,"wrong species, target plant",labels on other plants,labels on non-feeding photos,photos with the right output
+"plant only, no cut-off",138,17,0.123 (17/138; 95% CI 0.078-0.188),0.850 (17/20; 95% CI 0.640-0.948),3,56,62,0.123 (17/138; 95% CI 0.078-0.188)
+"plant only, cut-off",48,14,0.292 (14/48; 95% CI 0.182-0.432),0.700 (14/20; 95% CI 0.481-0.855),1,21,12,0.355 (49/138; 95% CI 0.280-0.438)
+"feeding filter, no cut-off",83,17,0.205 (17/83; 95% CI 0.132-0.304),0.850 (17/20; 95% CI 0.640-0.948),3,40,23,0.406 (56/138; 95% CI 0.327-0.489)
+full pipeline,38,14,0.368 (14/38; 95% CI 0.234-0.527),0.700 (14/20; 95% CI 0.481-0.855),1,16,7,0.558 (77/138; 95% CI 0.475-0.638)

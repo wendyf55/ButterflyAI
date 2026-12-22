@@ -1,0 +1,11 @@
+species,feeding photos,right species,lost at feeding step,unsure,wrong species,labels given for this species,of which right
+Medicago_sativa,211,0.479,0.265,0.237,0.019,107,101
+Leucanthemum_vulgare,235,0.502,0.132,0.332,0.034,133,118
+Tripleurospermum_inodorum,267,0.536,0.030,0.378,0.056,150,143
+Sisymbrium_loeselii,113,0.549,0.186,0.248,0.018,67,62
+Achillea_millefolium,165,0.570,0.127,0.261,0.042,99,94
+Apocynum_androsaemifolium,118,0.636,0.144,0.169,0.051,77,75
+Anaphalis_margaritacea,309,0.673,0.110,0.204,0.013,218,208
+Asclepias_speciosa,82,0.695,0.146,0.146,0.012,61,57
+Cirsium_arvense,576,0.781,0.116,0.094,0.009,455,450
+Ericameria_nauseosa,65,0.815,0.077,0.077,0.031,55,53

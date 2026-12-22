@@ -1,0 +1,11 @@
+model,fold,share_classified_nonfeeding
+Baseline (real only),0,0.49
+Baseline (real only),1,0.17117117117117117
+Baseline (real only),2,0.4
+Baseline (real only),3,0.27586206896551724
+Baseline (real only),4,0.1896551724137931
+CPDA model,0,0.89
+CPDA model,1,0.9819819819819819
+CPDA model,2,0.9363636363636364
+CPDA model,3,0.9224137931034483
+CPDA model,4,0.9396551724137931

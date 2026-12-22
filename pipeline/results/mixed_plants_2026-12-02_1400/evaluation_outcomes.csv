@@ -1,0 +1,13 @@
+set-up,truth,right species,wrong species,unsure,not_feeding
+"plant only, no cut-off","feeding, target plant",17,3,0,0
+"plant only, no cut-off","feeding, other plant",0,56,0,0
+"plant only, no cut-off",non-feeding,0,62,0,0
+"plant only, cut-off","feeding, target plant",14,1,5,0
+"plant only, cut-off","feeding, other plant",0,21,35,0
+"plant only, cut-off",non-feeding,0,12,50,0
+"feeding filter, no cut-off","feeding, target plant",17,3,0,0
+"feeding filter, no cut-off","feeding, other plant",0,40,0,16
+"feeding filter, no cut-off",non-feeding,0,23,0,39
+full pipeline,"feeding, target plant",14,1,5,0
+full pipeline,"feeding, other plant",0,16,24,16
+full pipeline,non-feeding,0,7,16,39

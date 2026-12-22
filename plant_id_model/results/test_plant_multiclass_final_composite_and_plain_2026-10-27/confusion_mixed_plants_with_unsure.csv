@@ -1,0 +1,12 @@
+label,Achillea_millefolium,Anaphalis_margaritacea,Apocynum_androsaemifolium,Asclepias_speciosa,Cirsium_arvense,Ericameria_nauseosa,Leucanthemum_vulgare,Medicago_sativa,Sisymbrium_loeselii,Tripleurospermum_inodorum,unsure
+Achillea_millefolium,1,0,0,0,0,0,0,0,0,0,1
+Anaphalis_margaritacea,0,4,0,0,0,0,0,0,0,0,1
+Apocynum_androsaemifolium,0,0,1,0,0,0,0,0,0,0,0
+Asclepias_speciosa,0,0,0,0,0,0,0,0,0,0,1
+Cirsium_arvense,0,0,0,0,1,0,0,0,0,0,0
+Ericameria_nauseosa,0,0,0,0,0,0,0,0,0,0,0
+Leucanthemum_vulgare,0,0,0,0,0,1,8,0,0,0,4
+Medicago_sativa,0,0,0,1,0,0,0,0,0,0,0
+Sisymbrium_loeselii,0,0,0,0,0,0,0,0,0,0,0
+Tripleurospermum_inodorum,0,0,0,0,0,0,0,0,0,0,0
+other_plant,1,0,11,2,0,0,1,8,8,0,83

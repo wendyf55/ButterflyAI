@@ -1,0 +1,8 @@
+{
+  "script": "choose_cutoff.py",
+  "date": "2026-12-22T22:47:32",
+  "python": "3.10.12",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.9",
+  "input": "plant_id_model/results/multiclass_xval_2026-10-20_1536/predictions.csv"
+}

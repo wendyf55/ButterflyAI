@@ -1,0 +1,40 @@
+Run folder: /Users/wfrankel/Desktop/Tseng-Lab/ButterflyAI/plant_id_model/results/train_plant_multiclass_final_composite_and_plain_2026-10-27
+Model will be saved to: /Users/wfrankel/Desktop/Tseng-Lab/ButterflyAI/plant_id_model/models/plant_multiclass_final_composite_and_plain_2026-10-27.keras
+Training on 19684 images (all folds)
+kind                       composite  plain
+label                                      
+Achillea_millefolium            1439    500
+Anaphalis_margaritacea          1205    500
+Apocynum_androsaemifolium       1430    500
+Asclepias_speciosa              1218    500
+Cirsium_arvense                 1233    800
+Ericameria_nauseosa             1534    500
+Leucanthemum_vulgare            1707    498
+Medicago_sativa                 1478    500
+Sisymbrium_loeselii             1023    840
+Tripleurospermum_inodorum       1779    500
+Found 19684 validated image filenames belonging to 10 classes.
+Class indices: {'Achillea_millefolium': 0, 'Anaphalis_margaritacea': 1, 'Apocynum_androsaemifolium': 2, 'Asclepias_speciosa': 3, 'Cirsium_arvense': 4, 'Ericameria_nauseosa': 5, 'Leucanthemum_vulgare': 6, 'Medicago_sativa': 7, 'Sisymbrium_loeselii': 8, 'Tripleurospermum_inodorum': 9}
+Epoch 1/10
+616/616 - 189s - 307ms/step - accuracy: 0.2932 - loss: 2.6222
+Epoch 2/10
+616/616 - 175s - 285ms/step - accuracy: 0.5896 - loss: 1.3086
+Epoch 3/10
+616/616 - 172s - 279ms/step - accuracy: 0.7196 - loss: 0.9024
+Epoch 4/10
+616/616 - 173s - 280ms/step - accuracy: 0.7715 - loss: 0.7286
+Epoch 5/10
+616/616 - 173s - 281ms/step - accuracy: 0.8137 - loss: 0.5945
+Epoch 6/10
+616/616 - 172s - 279ms/step - accuracy: 0.8374 - loss: 0.5183
+Epoch 7/10
+616/616 - 171s - 278ms/step - accuracy: 0.8572 - loss: 0.4510
+Epoch 8/10
+616/616 - 170s - 276ms/step - accuracy: 0.8776 - loss: 0.3821
+Epoch 9/10
+616/616 - 172s - 279ms/step - accuracy: 0.8916 - loss: 0.3404
+Epoch 10/10
+616/616 - 176s - 285ms/step - accuracy: 0.9030 - loss: 0.3021
+
+Saved model to /Users/wfrankel/Desktop/Tseng-Lab/ButterflyAI/plant_id_model/models/plant_multiclass_final_composite_and_plain_2026-10-27.keras
+Run record in /Users/wfrankel/Desktop/Tseng-Lab/ButterflyAI/plant_id_model/results/train_plant_multiclass_final_composite_and_plain_2026-10-27

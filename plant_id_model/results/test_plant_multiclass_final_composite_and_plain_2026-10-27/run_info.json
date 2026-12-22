@@ -1,0 +1,26 @@
+{
+  "script": "test_plant_final_model.py",
+  "date": "2026-12-22T16:00:08",
+  "git_commit": "ece5c6a5213a61d84fc39169894505f1dafd4809",
+  "git_uncommitted_changes": [],
+  "python": "3.11.16",
+  "tensorflow": "2.19.1",
+  "model_file": "plant_id_model/models/plant_multiclass_final_composite_and_plain_2026-10-27.keras",
+  "model_md5": "e608b70e263ed04740e291304d07963b",
+  "cutoff": 0.952,
+  "cutoff_source": "multiclass_xval_2026-10-20_1536, plain photos, lowest top score with >= 97% accuracy on kept",
+  "image_size": [
+    224,
+    224
+  ],
+  "resize": "nearest",
+  "test_csvs_md5": {
+    "gold": "f01240220185b8b6cb7e4bd553809c41",
+    "mixed_plants": "512d08c011d4852262b25b5187d8c079"
+  },
+  "n_images": {
+    "gold": 2162,
+    "mixed_plants": 138,
+    "sanity": 200
+  }
+}

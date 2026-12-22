@@ -1,0 +1,71 @@
+{
+  "script": "Plant_multiclass_train_on_ALL.py",
+  "started": "2026-10-27T15:53:05",
+  "git_commit": "ece5c6a5213a61d84fc39169894505f1dafd4809",
+  "git_uncommitted_changes": [],
+  "python": "3.11.16",
+  "tensorflow": "2.19.1",
+  "machine": "macOS-15.7.3-arm64-arm-64bit",
+  "gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "config": {
+    "use_kinds": [
+      "composite",
+      "plain"
+    ],
+    "seed": 321,
+    "img_size": [
+      224,
+      224
+    ],
+    "batch_size": 32,
+    "epochs": 10,
+    "learning_rate": 1e-05,
+    "dropout": 0.5,
+    "dense_units": 512,
+    "trainable_block": "conv5_block",
+    "species": [
+      "Achillea_millefolium",
+      "Anaphalis_margaritacea",
+      "Apocynum_androsaemifolium",
+      "Asclepias_speciosa",
+      "Cirsium_arvense",
+      "Ericameria_nauseosa",
+      "Leucanthemum_vulgare",
+      "Medicago_sativa",
+      "Sisymbrium_loeselii",
+      "Tripleurospermum_inodorum"
+    ]
+  },
+  "data": {
+    "training_csv": "data/splits/plant/dev_pool.csv",
+    "training_csv_md5": "ff60c7660feaa7d258175ebb91b10fbe",
+    "n_images": 19684,
+    "counts": {
+      "Achillea_millefolium_composite": 1439,
+      "Achillea_millefolium_plain": 500,
+      "Anaphalis_margaritacea_composite": 1205,
+      "Anaphalis_margaritacea_plain": 500,
+      "Apocynum_androsaemifolium_composite": 1430,
+      "Apocynum_androsaemifolium_plain": 500,
+      "Asclepias_speciosa_composite": 1218,
+      "Asclepias_speciosa_plain": 500,
+      "Cirsium_arvense_composite": 1233,
+      "Cirsium_arvense_plain": 800,
+      "Ericameria_nauseosa_composite": 1534,
+      "Ericameria_nauseosa_plain": 500,
+      "Leucanthemum_vulgare_composite": 1707,
+      "Leucanthemum_vulgare_plain": 498,
+      "Medicago_sativa_composite": 1478,
+      "Medicago_sativa_plain": 500,
+      "Sisymbrium_loeselii_composite": 1023,
+      "Sisymbrium_loeselii_plain": 840,
+      "Tripleurospermum_inodorum_composite": 1779,
+      "Tripleurospermum_inodorum_plain": 500
+    }
+  },
+  "model_file": "plant_id_model/models/plant_multiclass_final_composite_and_plain_2026-10-27.keras",
+  "model_md5": "e608b70e263ed04740e291304d07963b",
+  "finished": "2026-10-27T16:22:11"
+}

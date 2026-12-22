@@ -1,0 +1,39 @@
+{
+  "script": "run_pipeline.py",
+  "started": "2026-12-02T14:00:03",
+  "finished": "2026-12-02T14:00:11",
+  "git_commit": "ece5c6a5213a61d84fc39169894505f1dafd4809",
+  "git_uncommitted_changes": [],
+  "python": "3.11.16",
+  "tensorflow": "2.19.1",
+  "machine": "macOS-15.7.3-arm64-arm-64bit",
+  "input_csv": "data/splits/pipeline/test_mixed_plants.csv",
+  "input_md5": "abe3fbb62bc4f2745f12c1da3aeee7dd",
+  "limit": null,
+  "n_photos": 138,
+  "n_load_errors": 0,
+  "feeding_model": "feeding_model/models/feeding_final_real_and_super_2026-10-01.keras",
+  "feeding_model_md5": "648ce3d80f97fad21af7a7bab2c93513",
+  "feeding_threshold": 0.5,
+  "feeding_score_meaning": "P(non-feeding); classes F=0, N=1",
+  "plant_model": "plant_id_model/models/plant_multiclass_final_composite_and_plain_2026-10-27.keras",
+  "plant_model_md5": "e608b70e263ed04740e291304d07963b",
+  "plant_species_order": [
+    "Achillea_millefolium",
+    "Anaphalis_margaritacea",
+    "Apocynum_androsaemifolium",
+    "Asclepias_speciosa",
+    "Cirsium_arvense",
+    "Ericameria_nauseosa",
+    "Leucanthemum_vulgare",
+    "Medicago_sativa",
+    "Sisymbrium_loeselii",
+    "Tripleurospermum_inodorum"
+  ],
+  "plant_cutoff": 0.952,
+  "image_size": [
+    224,
+    224
+  ],
+  "resize": "nearest"
+}
